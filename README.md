@@ -14,6 +14,12 @@
 
 本项目为定量经济史研究者提供一个 Codex skill，用于整理人口调查、农林统计、县域年鉴等扫描史料。它把每个数字和对应的地名、分类、单位、限定语放在同一条观测里，并保留回查原件的位置。
 
+如果这个工具帮你整理了史料，欢迎在[项目主页](https://github.com/maxwell2732/history-data-codex)点亮 ⭐ Star。想按自己的史料调整提取流程，可以先 [Fork 本仓库](https://github.com/maxwell2732/history-data-codex/fork)，再克隆自己的副本。
+
+发表论文或分享数据集时，请在方法部分或数据说明中注明所用工具。下面这句可以直接引用：
+
+> 本研究使用朱晨（Chen Zhu）开发的 [History Data Codex](https://github.com/maxwell2732/history-data-codex)（mantie）提取史料中的统计表。
+
 ## 图例｜一个「五」怎样成为一条观测
 
 《满铁调查报告（第一辑）》第 1 册，PDF 阅读器第 55 页，汇编印刷页「三一」。点击任一图可查看原尺寸。
@@ -30,9 +36,10 @@
 
 ## 快速开始
 
-1. 克隆仓库，在支持图像输入的 Codex 会话中打开仓库根目录。
-2. 将原书放入 `data/raw/`。本地渲染和归档需要 Python 与 PyMuPDF，可用 `python -m pip install pymupdf` 安装依赖。
-3. 用下面的提示词启动提取。导出后，在 `data/csv/` 中打开 CSV 或同名来源卡。
+1. **给项目点个 Star，再 Fork 一份（推荐）。** 打开[项目主页](https://github.com/maxwell2732/history-data-codex)，点击右上角的 **Star** 支持项目，再点 [Fork](https://github.com/maxwell2732/history-data-codex/fork) 将仓库复制到自己的 GitHub 账号。
+2. 克隆自己的 Fork，在支持图像输入的 Codex 会话中打开仓库根目录。也可以直接克隆原仓库。
+3. 将原书放入 `data/raw/`。本地渲染和归档需要 Python 与 PyMuPDF，可用 `python -m pip install pymupdf` 安装依赖。
+4. 用下面的提示词启动提取。导出后，在 `data/csv/` 中打开 CSV 或同名来源卡。
 
 > 用 $mantie 提取 data/raw/满铁调查报告 （第一辑）1.pdf 第 55 页开始的《户数人口一览表》。找到续表终点，一行记录一个部落的一项指标。保留原文、单位、页码和待核项，并生成 CSV 和来源卡。
 
@@ -73,6 +80,10 @@ python .agents/skills/mantie/scripts/publish_csv.py "户数人口一览表.csv" 
 </details>
 
 ## 研究任务提示词
+
+**先把整书目录整理成逐页索引**
+
+> 用 $mantie 先读《满铁调查报告（第一辑）》第 1 册的目录，再逐页核对扫描件，在 `data/csv/` 导出整册页码索引 CSV。每个 PDF 阅读器页码占一行，从 1 编起，书名页、前言和空白页也保留。按顺序填写「PDF页码、汇编印刷页码、所属部分、印刷页码核对状态、页面说明、原始PDF、表格名称、表格内容介绍」。所属部分沿用原目录的章节名；按扫描件照录印刷页码，无页码时留空并标记「无印刷页码」，难辨时标记「待核」。有表的页面记录原表名，并用一句话说明统计对象和指标；续页注明「续表」，无表页的最后两列留空。
 
 **跨页合并**
 

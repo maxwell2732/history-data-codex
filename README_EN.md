@@ -14,6 +14,12 @@
 
 A Codex skill for quantitative economic historians working with scanned censuses, agricultural surveys, and county statistical yearbooks. Each observation keeps its place name, category, unit, and qualifications alongside the transcribed figure and a location in the source.
 
+If this skill helped you work with archival sources, give it a ⭐ Star on the [project page](https://github.com/maxwell2732/history-data-codex). To adapt the workflow to your sources, [fork the repository](https://github.com/maxwell2732/history-data-codex/fork) and clone your copy.
+
+When publishing a paper or sharing a dataset, please credit the tool in your methods section or data documentation. You can use this sentence directly.
+
+> We used [History Data Codex](https://github.com/maxwell2732/history-data-codex) (the mantie skill), developed by Chen Zhu (朱晨), to transcribe statistical tables from archival sources.
+
 ## Reading the plate · How 五 becomes an observation
 
 The two views show the household table in the first volume of *Mantetsu Survey Reports, First Series* (《满铁调查报告（第一辑）》). It is page 55 in the PDF reader and page 三一 (31) in the collected edition. Select either image to open it at full resolution.
@@ -30,9 +36,10 @@ Find 車陸 in the top row of the scan. Follow its column down to the row labele
 
 ## Getting started
 
-1. Clone the repository and open its root in a Codex session with image input.
-2. Place the source PDF in `data/raw/`. The rendering and archiving tools require Python and PyMuPDF. Install the dependency with `python -m pip install pymupdf`.
-3. Use the prompt below. Open the resulting CSV or its matching source note in `data/csv/`.
+1. **Star and fork the repository (recommended).** On the [project page](https://github.com/maxwell2732/history-data-codex), select **Star** to support the project, then [Fork](https://github.com/maxwell2732/history-data-codex/fork) to create a copy in your GitHub account.
+2. Clone your fork and open its root in a Codex session with image input. You can also clone the original repository directly.
+3. Place the source PDF in `data/raw/`. The rendering and archiving tools require Python and PyMuPDF. Install the dependency with `python -m pip install pymupdf`.
+4. Use the prompt below. Open the resulting CSV or its matching source note in `data/csv/`.
 
 > Use $mantie to extract the household and population table beginning on PDF reader page 55 of data/raw/满铁调查报告 （第一辑）1.pdf. Find the end of the table and record one measure per settlement per row. Preserve the original text, units, page references, and unresolved readings. Export the CSV and its source note.
 
@@ -73,6 +80,10 @@ python .agents/skills/mantie/scripts/publish_csv.py "户数人口一览表.csv" 
 </details>
 
 ## Prompts for research tasks
+
+**Turn the contents into a page-by-page index**
+
+> Use $mantie to read the contents of volume 1 of *Mantetsu Survey Reports, First Series*, then check each scanned page and export the volume index as a CSV in `data/csv/`. Use one row per PDF reader page, starting at 1, including the title page, preface, and blank pages. Use these columns in order: PDF page, printed page in the collected edition, section, printed page verification status, page description, source PDF, table title, and table description. Use the section titles from the contents and transcribe printed page labels as shown. Leave the printed page field empty on unnumbered pages and mark their status “unnumbered.” Mark ambiguous readings “needs review.” For each table, record its printed title and briefly describe what it measures and for whom or where. Mark continuation pages and leave the final two fields empty on pages without tables.
 
 **Join a continuation table**
 
