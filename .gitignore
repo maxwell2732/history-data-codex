@@ -1,0 +1,21 @@
+# Keep the local research collection out of version control.
+/data/*
+!/data/raw/
+!/data/csv/
+/data/raw/*
+/data/csv/*
+!/data/raw/.gitkeep
+!/data/csv/.gitkeep
+*.pdf
+*.csv
+*.parquet
+/tmp/
+/outputs/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
