@@ -36,7 +36,7 @@
 
 ## 快速开始
 
-1. **给项目点个 Star，再 Fork 一份（推荐）。** 打开[项目主页](https://github.com/maxwell2732/history-data-codex)，点击右上角的 **Star** 支持项目，再点 [Fork](https://github.com/maxwell2732/history-data-codex/fork) 将仓库复制到自己的 GitHub 账号。
+1. **给项目点个 Star，再 Fork 一份（推荐）。** 点击右上角的 **Star** 支持项目，再点 [Fork](https://github.com/maxwell2732/history-data-codex/fork) 将仓库复制到自己的 GitHub 账号。
 2. 克隆自己的 Fork，在支持图像输入的 Codex 会话中打开仓库根目录。也可以直接克隆原仓库。
 3. 将原书放入 `data/raw/`。本地渲染和归档需要 Python 与 PyMuPDF，可用 `python -m pip install pymupdf` 安装依赖。
 4. 用下面的提示词启动提取。导出后，在 `data/csv/` 中打开 CSV 或同名来源卡。
@@ -79,7 +79,7 @@ python .agents/skills/mantie/scripts/publish_csv.py "户数人口一览表.csv" 
 
 </details>
 
-## 研究任务提示词
+## 研究任务提示词示例
 
 **先把整书目录整理成逐页索引**
 
