@@ -17,7 +17,7 @@ description: 提取、校验、合并或评测近代中日文扫描史料统计�
 
 ## 文件位置与导出
 
-从项目根目录工作。默认在 `data/raw/` 查找原始 PDF。完成下述内容核查后，将临时 CSV 交给 `python .agents/skills/mantie/scripts/publish_csv.py <临时CSV> <原始PDF>`。默认写入 `data/csv/YYYY-MM-DD-书名-NNN.csv`，同日同书在已有最大编号后递增，首次为 001。交付前回读最终文件并给出实际路径；用户明确指定输出路径时遵从其要求。
+从项目根目录工作，在 `data/raw/` 查找原始 PDF。完成内容核查后，运行 `python .agents/skills/mantie/scripts/publish_csv.py <临时CSV> <原始PDF> --pages 55-56 --title "表名" --printed "原书页码" --note "审校状态及待核项"`，替换为实际范围、表名、印刷页和审校状态。非连续页传入如 `55,57-59`。印刷页辨不清时如实说明。默认保存到 `data/csv/`，CSV 与同名 Markdown 来源卡共用一个编号。核对来源卡里的原件哈希、页码、表名与记录数，再交付两个实际路径。用户指定的目录优先。
 
 ## 生成研究数据
 
