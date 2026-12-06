@@ -4,7 +4,7 @@
 
 **面向定量经济史的扫描史料统计表提取工具**
 
-**作者：朱晨（Chen Zhu） · 中国农业大学** · [GitHub @maxwell2732](https://github.com/maxwell2732)
+**作者：朱晨（Chen Zhu） · 中国农业大学 · 遗传社科研究** · [GitHub @maxwell2732](https://github.com/maxwell2732)
 
 [![Codex Skill](https://img.shields.io/badge/Codex_Skill-mantie-243B53?style=flat-square)](.agents/skills/mantie/SKILL.md)
 [![史料语言](https://img.shields.io/badge/史料语言-中文_·_日本語-9F4636?style=flat-square)](#怎样读一张历史统计表)
@@ -93,4 +93,4 @@ python .agents/skills/mantie/scripts/publish_csv.py "户数人口一览表.csv" 
 
 日常提取交付结构化草稿。零、空白、横线、不详和不可辨分别记录。原表合计与复算结果有差异时，保留印数，另外注明复算范围与差额。模型的多次放大判读共享同一来源，正式验证需要独立证据。
 
-本项目借鉴 **Econ-History-Harness** 的原件保护、像素溯源、独立读取、算术核查及人工裁决设计。需要多路识别、审校台或正式发布时，可配合单独部署的上游工具使用。[Econ-History-Harness](https://github.com/maxwell2732/econ-history-harness) · [审校与评测说明](.agents/skills/mantie/references/review.md)
+准备引用或发表时，研究者可依据页码和像素位置回看原件，记录独立读数、分歧与人工裁决。原始 PDF 存放在 `data/raw/`，提取数据与来源卡存放在 `data/csv/`，两个目录中的研究文件均由 Git 忽略。[审校与评测说明](.agents/skills/mantie/references/review.md)
