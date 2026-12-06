@@ -36,7 +36,7 @@
 
 ## 快速开始
 
-1. **Star 并 Fork 仓库（推荐）**：点击右上角 **Star** 支持项目，再点击 [Fork](https://github.com/maxwell2732/history-data-codex/fork) 复制到自己的 GitHub 账号下。
+1. **Star 并 Fork 仓库**：点击右上角 **Star** 支持项目，再点击 [Fork](https://github.com/maxwell2732/history-data-codex/fork) 复制到自己的 GitHub 账号下。
 2. **打开工作目录**：克隆自己的 Fork（或直接克隆本仓库），在支持图像输入的 Codex 会话中打开仓库根目录。
 3. **准备史料与环境**：把原始 PDF 放进 `data/raw/`。本地页面渲染和归档脚本依赖 Python 与 PyMuPDF，执行 `python -m pip install pymupdf` 即可安装。
 4. **开始提取**：发送下面这段提示词，完成后在 `data/csv/` 目录查看生成的 CSV 和同名来源卡：
