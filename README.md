@@ -1,5 +1,7 @@
 <div align="center">
 
+[![DOI](https://zenodo.org/badge/github/1485603854.svg)](https://doi.org/10.5281/zenodo.24910440)
+
 # History Data Codex
 
 **把近代中日文扫描史料里的统计表，整理成可回查的研究数据**
