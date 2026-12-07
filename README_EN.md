@@ -1,5 +1,7 @@
 <div align="center">
-
+  
+[![DOI](https://zenodo.org/badge/github/1485603854.svg)](https://doi.org/10.5281/zenodo.24910440)
+  
 # History Data Codex
 
 **Turn scanned Chinese and Japanese historical tables into traceable research data**
